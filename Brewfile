@@ -575,8 +575,8 @@ mas "Folder Peek", id: 1615988943
 mas "GarageBand", id: 682658836
 mas "GrandPerspective", id: 1111570163
 mas "iMovie", id: 408981434
-mas "Keynote", id: 361285480
 mas "Keynote", id: 409183694
+mas "Keynote", id: 361285480
 mas "LadioCast", id: 411213048
 mas "LanScan", id: 472226235
 mas "LINE", id: 539883307

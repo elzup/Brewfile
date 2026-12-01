@@ -530,6 +530,7 @@ cask "codex"
 cask "coolterm"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
 # Messaging app for WhatsApp, Facebook Messenger, Slack, Telegram and more
 cask "franz"

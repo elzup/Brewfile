@@ -542,6 +542,8 @@ cask "ghostty"
 cask "glide"
 # 2D and 3D game engine
 cask "godot"
+# Homebrew's official GUI
+cask "homebrew-app"
 # Java IDE by JetBrains
 cask "intellij-idea"
 # Intercept, modify, replay, save HTTP/S traffic

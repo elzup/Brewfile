@@ -1,4 +1,5 @@
 tap "anomalyco/tap"
+tap "anthropics/tap"
 tap "borkdude/brew"
 tap "carlocab/personal"
 tap "cj-bc/cj-bc"
@@ -518,6 +519,7 @@ brew "zplug"
 brew "zsh"
 # GPU-accelerated terminal emulator
 cask "alacritty"
+cask "anthropics/tap/ant"
 # Compact TeX distribution as alternative to the full TeX Live / MacTeX
 cask "basictex"
 # 2-channel browser
